@@ -1,0 +1,41 @@
+{
+  "mode": "rq2",
+  "options": [
+    "KeepAliveTimeout",
+    "MaxKeepAliveRequests",
+    "SERVER_MAX_CONNECTIONS",
+    "SERVER_MAX_KEEP_ALIVE_REQUESTS",
+    "SSLVerifyDepth",
+    "StartServers",
+    "VirtualHost",
+    "KeepAlive",
+    "ProxyErrorOverride",
+    "mod_proxy.KeepAlive"
+  ],
+  "ndp_order": [
+    "MaxKeepAliveRequests",
+    "SERVER_MAX_CONNECTIONS",
+    "SERVER_MAX_KEEP_ALIVE_REQUESTS",
+    "KeepAliveTimeout",
+    "StartServers",
+    "VirtualHost",
+    "mod_proxy.KeepAlive",
+    "SSLVerifyDepth",
+    "ProxyErrorOverride",
+    "KeepAlive"
+  ],
+  "nmp_order": [
+    "MaxKeepAliveRequests",
+    "SERVER_MAX_CONNECTIONS",
+    "SERVER_MAX_KEEP_ALIVE_REQUESTS",
+    "KeepAliveTimeout",
+    "StartServers",
+    "VirtualHost",
+    "mod_proxy.KeepAlive",
+    "SSLVerifyDepth",
+    "ProxyErrorOverride",
+    "KeepAlive"
+  ],
+  "cpd_us_option_order": "random_per_run",
+  "shared_numeric_order": false
+}

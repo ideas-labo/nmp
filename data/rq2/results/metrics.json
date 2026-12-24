@@ -1,0 +1,199 @@
+{
+  "mysql": {
+    "NMP": {
+      "bugs_mean": 30.0,
+      "opts_per_bug": 1.6666666666666667,
+      "tests_per_bug": 14.9,
+      "min_per_bug": 65.56,
+      "n_runs": 10
+    },
+    "CPD": {
+      "opts_per_bug": 5.1,
+      "min_per_bug": 380.2,
+      "tests_per_bug": 86.4090909090909,
+      "source": "NDP Table X for options and time. Tests estimated from time and minutes per test."
+    },
+    "US": {
+      "opts_per_bug": 5.1,
+      "min_per_bug": 380.2,
+      "tests_per_bug": 86.4090909090909,
+      "source": "NDP Table X for options and time. Tests estimated from time and minutes per test."
+    }
+  },
+  "mariadb": {
+    "NMP": {
+      "bugs_mean": 10.0,
+      "opts_per_bug": 1.0,
+      "tests_per_bug": 1.54,
+      "min_per_bug": 1.6940000000000004,
+      "n_runs": 10
+    },
+    "CPD": {
+      "opts_per_bug": 12.7,
+      "min_per_bug": 324.7,
+      "tests_per_bug": 295.18181818181813,
+      "source": "NDP Table X for options and time. Tests estimated from time and minutes per test."
+    },
+    "US": {
+      "opts_per_bug": 12.7,
+      "min_per_bug": 324.7,
+      "tests_per_bug": 295.18181818181813,
+      "source": "NDP Table X for options and time. Tests estimated from time and minutes per test."
+    }
+  },
+  "httpd": {
+    "NMP": {
+      "bugs_mean": 5.0,
+      "opts_per_bug": 1.0,
+      "tests_per_bug": 3.4,
+      "min_per_bug": 14.280000000000005,
+      "n_runs": 10
+    },
+    "CPD": {
+      "opts_per_bug": 30.3,
+      "min_per_bug": 1351.6,
+      "tests_per_bug": 321.8095238095238,
+      "source": "NDP Table X for options and time. Tests estimated from time and minutes per test."
+    },
+    "US": {
+      "opts_per_bug": 30.3,
+      "min_per_bug": 1351.6,
+      "tests_per_bug": 321.8095238095238,
+      "source": "NDP Table X for options and time. Tests estimated from time and minutes per test."
+    }
+  },
+  "gcc": {
+    "NMP": {
+      "bugs_mean": 15.0,
+      "opts_per_bug": 1.0,
+      "tests_per_bug": 1.6,
+      "min_per_bug": 2.0038095238095237,
+      "n_runs": 10
+    },
+    "CPD": {
+      "opts_per_bug": 2.5,
+      "min_per_bug": 21.0,
+      "tests_per_bug": 16.768060836501903,
+      "source": "NDP Table X for options and time. Tests estimated from time and minutes per test."
+    },
+    "US": {
+      "opts_per_bug": 2.3,
+      "min_per_bug": 19.4,
+      "tests_per_bug": 15.490494296577946,
+      "source": "NDP Table X for options and time. Tests estimated from time and minutes per test."
+    }
+  },
+  "clang": {
+    "NMP": {
+      "bugs_mean": 6.0,
+      "opts_per_bug": 1.0,
+      "tests_per_bug": 4.933333333333334,
+      "min_per_bug": 5.739612188365651,
+      "n_runs": 10
+    },
+    "CPD": {
+      "opts_per_bug": 5.5,
+      "min_per_bug": 46.2,
+      "tests_per_bug": 39.71,
+      "source": "NDP Table X for options and time. Tests estimated from time and minutes per test."
+    },
+    "US": {
+      "opts_per_bug": 6.3,
+      "min_per_bug": 53.2,
+      "tests_per_bug": 45.72666666666667,
+      "source": "NDP Table X for options and time. Tests estimated from time and minutes per test."
+    }
+  },
+  "x264": {
+    "NMP": {
+      "bugs_mean": 3.0,
+      "opts_per_bug": 9.666666666666668,
+      "tests_per_bug": 577.2,
+      "min_per_bug": 519.0200757222224,
+      "n_runs": 10
+    },
+    "CPD": {
+      "bugs_mean": 1.0,
+      "opts_per_bug": 22.3,
+      "tests_per_bug": 701.9,
+      "min_per_bug": 404.99182216666657,
+      "n_runs": 10
+    },
+    "US": {
+      "bugs_mean": 1.0,
+      "opts_per_bug": 21.6,
+      "tests_per_bug": 1424.9,
+      "min_per_bug": 1158.106694666667,
+      "n_runs": 10
+    }
+  },
+  "lighttpd": {
+    "NMP": {
+      "bugs_mean": 15.0,
+      "opts_per_bug": 3.4666666666666672,
+      "tests_per_bug": 341.7133333333333,
+      "min_per_bug": 14.29467155555555,
+      "n_runs": 10
+    },
+    "CPD": {
+      "bugs_mean": 7.0,
+      "opts_per_bug": 6.7285714285714295,
+      "tests_per_bug": 343.18571428571425,
+      "min_per_bug": 13.282603809523806,
+      "n_runs": 10
+    },
+    "US": {
+      "bugs_mean": 14.0,
+      "opts_per_bug": 3.8,
+      "tests_per_bug": 499.0357142857142,
+      "min_per_bug": 19.42226047619047,
+      "n_runs": 10
+    }
+  },
+  "xz": {
+    "NMP": {
+      "bugs_mean": 9.0,
+      "opts_per_bug": 3.111111111111111,
+      "tests_per_bug": 82.65555555555554,
+      "min_per_bug": 2.2534695187911113,
+      "n_runs": 10
+    },
+    "CPD": {
+      "bugs_mean": 3.0,
+      "opts_per_bug": 5.466666666666667,
+      "tests_per_bug": 121.00000000000003,
+      "min_per_bug": 3.0805677040422226,
+      "n_runs": 10
+    },
+    "US": {
+      "bugs_mean": 3.0,
+      "opts_per_bug": 5.3,
+      "tests_per_bug": 162.66666666666669,
+      "min_per_bug": 4.314089050371667,
+      "n_runs": 10
+    }
+  },
+  "lrzip": {
+    "NMP": {
+      "bugs_mean": 12.0,
+      "opts_per_bug": 2.25,
+      "tests_per_bug": 49.25,
+      "min_per_bug": 1.3119325418,
+      "n_runs": 10
+    },
+    "CPD": {
+      "bugs_mean": 5.0,
+      "opts_per_bug": 5.4399999999999995,
+      "tests_per_bug": 123.6,
+      "min_per_bug": 3.8716575931999997,
+      "n_runs": 10
+    },
+    "US": {
+      "bugs_mean": 5.0,
+      "opts_per_bug": 5.4799999999999995,
+      "tests_per_bug": 172.7,
+      "min_per_bug": 5.09094489502,
+      "n_runs": 10
+    }
+  }
+}

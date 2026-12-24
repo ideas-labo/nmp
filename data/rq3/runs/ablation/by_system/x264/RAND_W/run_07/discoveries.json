@@ -1,0 +1,26 @@
+[
+  {
+    "bug_id": "CPB-V-009",
+    "option": "subme",
+    "options_tested": 14,
+    "tests": 990,
+    "cost": 61805.936700000006,
+    "version": "x264_0.164"
+  },
+  {
+    "bug_id": "CPB-V-008",
+    "option": "aq-mode",
+    "options_tested": 15,
+    "tests": 1000,
+    "cost": 61942.206300000005,
+    "version": "x264_0.164"
+  },
+  {
+    "bug_id": "CPB-V-010",
+    "option": "subme",
+    "options_tested": 29,
+    "tests": 1838,
+    "cost": 96318.55770000002,
+    "version": "x264_0.165"
+  }
+]

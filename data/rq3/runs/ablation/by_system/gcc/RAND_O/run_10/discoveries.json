@@ -1,0 +1,107 @@
+[
+  {
+    "bug_id": "anon_10_0",
+    "option": "fno_devirtualize",
+    "options_tested": 8,
+    "tests": 24.0,
+    "cost": 0.0
+  },
+  {
+    "bug_id": "anon_6_0",
+    "option": "finline_functions",
+    "options_tested": 9,
+    "tests": 25.0,
+    "cost": 0.0
+  },
+  {
+    "bug_id": "anon_7_0",
+    "option": "arch_bits",
+    "options_tested": 11,
+    "tests": 31.0,
+    "cost": 0.0
+  },
+  {
+    "bug_id": "anon_14_0",
+    "option": "ffunction_sections",
+    "options_tested": 12,
+    "tests": 32.0,
+    "cost": 0.0
+  },
+  {
+    "bug_id": "anon_4_0",
+    "option": "debug_g",
+    "options_tested": 13,
+    "tests": 33.0,
+    "cost": 0.0
+  },
+  {
+    "bug_id": "anon_3_0",
+    "option": "prefetch_loop_arrays",
+    "options_tested": 18,
+    "tests": 50.0,
+    "cost": 0.0
+  },
+  {
+    "bug_id": "anon_8_0",
+    "option": "flto",
+    "options_tested": 19,
+    "tests": 51.0,
+    "cost": 0.0
+  },
+  {
+    "bug_id": "anon_15_0",
+    "option": "fno_common",
+    "options_tested": 26,
+    "tests": 80.0,
+    "cost": 0.0
+  },
+  {
+    "bug_id": "anon_5_0",
+    "option": "sanitize_address",
+    "options_tested": 27,
+    "tests": 81.0,
+    "cost": 0.0
+  },
+  {
+    "bug_id": "anon_1_0",
+    "option": "fno_tree_sra",
+    "options_tested": 28,
+    "tests": 82.0,
+    "cost": 0.0
+  },
+  {
+    "bug_id": "anon_12_0",
+    "option": "wsequence_point",
+    "options_tested": 30,
+    "tests": 84.0,
+    "cost": 0.0
+  },
+  {
+    "bug_id": "anon_9_0",
+    "option": "fno_inline",
+    "options_tested": 32,
+    "tests": 94.0,
+    "cost": 0.0
+  },
+  {
+    "bug_id": "anon_13_0",
+    "option": "fomit_frame_pointer",
+    "options_tested": 33,
+    "tests": 95.0,
+    "cost": 0.0
+  },
+  {
+    "bug_id": "anon_2_0",
+    "option": "opt_level",
+    "options_tested": 34,
+    "tests": 99.0,
+    "cost": 0.0
+  },
+  {
+    "bug_id": "anon_11_0",
+    "option": "fbounds_check",
+    "options_tested": 37,
+    "tests": 103.0,
+    "cost": 0.0
+  }
+]

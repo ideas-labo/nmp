@@ -1,0 +1,44 @@
+[
+  {
+    "option": "opt_level",
+    "options_tested": 1,
+    "tests": 3,
+    "cost": 0.5989,
+    "version": "clang_3.2"
+  },
+  {
+    "option": "debug_g",
+    "options_tested": 2,
+    "tests": 13,
+    "cost": 2.5799,
+    "version": "clang_3.2"
+  },
+  {
+    "option": "sanitize_address",
+    "options_tested": 3,
+    "tests": 23,
+    "cost": 4.628500000000001,
+    "version": "clang_3.2"
+  },
+  {
+    "option": "arch_bits",
+    "options_tested": 4,
+    "tests": 31,
+    "cost": 6.158600000000001,
+    "version": "clang_3.2"
+  },
+  {
+    "option": "flto",
+    "options_tested": 5,
+    "tests": 39,
+    "cost": 7.733900000000001,
+    "version": "clang_3.2"
+  },
+  {
+    "option": "fno_inline",
+    "options_tested": 6,
+    "tests": 49,
+    "cost": 9.9405,
+    "version": "clang_3.2"
+  }
+]

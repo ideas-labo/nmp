@@ -1,0 +1,10 @@
+[
+  {
+    "bug_id": "CPB-V-008",
+    "option": "aq-mode",
+    "options_tested": 24,
+    "tests": 1626,
+    "cost": 74658.0158,
+    "version": "x264_0.164"
+  }
+]

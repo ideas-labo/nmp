@@ -1,0 +1,212 @@
+[
+  {
+    "option": "storage_engine",
+    "options_tested": 1,
+    "tests": 8,
+    "cost": 27.434498,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "innodb_file_per_table",
+    "options_tested": 2,
+    "tests": 16,
+    "cost": 48.876542,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "innodb_flush_method",
+    "options_tested": 3,
+    "tests": 60,
+    "cost": 118.591334,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "foreign_key_checks",
+    "options_tested": 4,
+    "tests": 68,
+    "cost": 144.016374,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "innodb_log_file_size",
+    "options_tested": 5,
+    "tests": 111,
+    "cost": 280.01768400000003,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "innodb_flush_log_at_trx_commit",
+    "options_tested": 6,
+    "tests": 118,
+    "cost": 283.54048400000005,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "innodb_buffer_pool_size",
+    "options_tested": 7,
+    "tests": 192,
+    "cost": 646.033484,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "query_cache_size",
+    "options_tested": 9,
+    "tests": 250,
+    "cost": 793.198874,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "binlog_format",
+    "options_tested": 10,
+    "tests": 272,
+    "cost": 934.82,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "innodb_fill_factor",
+    "options_tested": 12,
+    "tests": 465,
+    "cost": 1204.89019,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "innodb_io_capacity",
+    "options_tested": 13,
+    "tests": 538,
+    "cost": 1491.58119,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "innodb_max_dirty_pages_pct",
+    "options_tested": 14,
+    "tests": 581,
+    "cost": 1679.5357900000001,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "innodb_read_ahead_threshold",
+    "options_tested": 15,
+    "tests": 652,
+    "cost": 2007.9614900000001,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "innodb_thread_concurrency",
+    "options_tested": 16,
+    "tests": 723,
+    "cost": 2357.49849,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "join_buffer_size",
+    "options_tested": 17,
+    "tests": 767,
+    "cost": 2653.87269,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "sort_buffer_size",
+    "options_tested": 18,
+    "tests": 811,
+    "cost": 2941.8477900000003,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "sync_binlog",
+    "options_tested": 19,
+    "tests": 834,
+    "cost": 3193.29799,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "table_open_cache",
+    "options_tested": 20,
+    "tests": 879,
+    "cost": 3471.42079,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "innodb_adaptive_hash_index",
+    "options_tested": 21,
+    "tests": 887,
+    "cost": 3494.5341900000003,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "innodb_stats_persistent",
+    "options_tested": 22,
+    "tests": 895,
+    "cost": 3527.113314,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "old_alter_table",
+    "options_tested": 23,
+    "tests": 903,
+    "cost": 3541.793708,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "performance_schema",
+    "options_tested": 24,
+    "tests": 911,
+    "cost": 3559.553088,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "relay_log_recovery",
+    "options_tested": 25,
+    "tests": 919,
+    "cost": 3582.517922,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "skip-thread-priority",
+    "options_tested": 26,
+    "tests": 927,
+    "cost": 3604.184422,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "index_merge",
+    "options_tested": 27,
+    "tests": 935,
+    "cost": 3625.289762,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "query_cache_type",
+    "options_tested": 28,
+    "tests": 958,
+    "cost": 3682.769362,
+    "version": "mysql_5.5"
+  },
+  {
+    "option": "innodb_change_buffer_max_size",
+    "options_tested": 42,
+    "tests": 1321,
+    "cost": 1005.344528,
+    "version": "mysql_5.6"
+  },
+  {
+    "option": "innodb_io_capacity_max",
+    "options_tested": 46,
+    "tests": 1608,
+    "cost": 1759.7258999999997,
+    "version": "mysql_5.6"
+  },
+  {
+    "option": "innodb_lru_scan_depth",
+    "options_tested": 47,
+    "tests": 1651,
+    "cost": 1942.0707999999997,
+    "version": "mysql_5.6"
+  },
+  {
+    "option": "innodb_sort_buffer_size",
+    "options_tested": 50,
+    "tests": 1811,
+    "cost": 3258.4547,
+    "version": "mysql_5.6"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "mode": "rq2",
+  "options": [
+    "KeepAliveTimeout",
+    "MaxKeepAliveRequests",
+    "SERVER_MAX_CONNECTIONS",
+    "SERVER_MAX_KEEP_ALIVE_REQUESTS",
+    "SSLVerifyDepth",
+    "StartServers",
+    "VirtualHost"
+  ],
+  "ndp_order": [
+    "MaxKeepAliveRequests",
+    "SERVER_MAX_CONNECTIONS",
+    "SERVER_MAX_KEEP_ALIVE_REQUESTS",
+    "KeepAliveTimeout",
+    "StartServers",
+    "VirtualHost",
+    "SSLVerifyDepth"
+  ],
+  "nmp_order": [
+    "MaxKeepAliveRequests",
+    "SERVER_MAX_CONNECTIONS",
+    "SERVER_MAX_KEEP_ALIVE_REQUESTS",
+    "KeepAliveTimeout",
+    "StartServers",
+    "VirtualHost",
+    "SSLVerifyDepth"
+  ],
+  "cpd_us_option_order": "random_per_run",
+  "shared_numeric_order": false
+}

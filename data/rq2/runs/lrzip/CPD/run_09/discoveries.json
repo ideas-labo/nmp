@@ -1,0 +1,42 @@
+[
+  {
+    "bug_id": "CPB-Z-034",
+    "option": "level",
+    "options_tested": 11,
+    "tests": 246,
+    "cost": 378.70798582,
+    "version": "lrzip_0.641"
+  },
+  {
+    "bug_id": "CPB-Z-037",
+    "option": "level",
+    "options_tested": 17,
+    "tests": 372,
+    "cost": 602.69282583,
+    "version": "lrzip_0.650"
+  },
+  {
+    "bug_id": "CPB-Z-038",
+    "option": "memory",
+    "options_tested": 18,
+    "tests": 378,
+    "cost": 606.87983543,
+    "version": "lrzip_0.650"
+  },
+  {
+    "bug_id": "CPB-Z-040",
+    "option": "level",
+    "options_tested": 23,
+    "tests": 474,
+    "cost": 787.39256318,
+    "version": "lrzip_0.651"
+  },
+  {
+    "bug_id": "CPB-Z-042",
+    "option": "level",
+    "options_tested": 29,
+    "tests": 600,
+    "cost": 1022.84881225,
+    "version": "lrzip_0.660"
+  }
+]

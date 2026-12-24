@@ -1,0 +1,29 @@
+{
+  "mode": "rq2",
+  "options": [
+    "depth",
+    "dict",
+    "level",
+    "memory",
+    "extreme",
+    "format"
+  ],
+  "ndp_order": [
+    "format",
+    "depth",
+    "level",
+    "memory",
+    "extreme",
+    "dict"
+  ],
+  "nmp_order": [
+    "format",
+    "depth",
+    "level",
+    "memory",
+    "extreme",
+    "dict"
+  ],
+  "cpd_us_option_order": "random_per_run",
+  "shared_numeric_order": false
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "option": "fno_tree_sra",
+    "options_tested": 1,
+    "tests": 6,
+    "cost": 1.2227,
+    "version": "gcc_4.8.5"
+  },
+  {
+    "option": "opt_level",
+    "options_tested": 2,
+    "tests": 10,
+    "cost": 2.0408,
+    "version": "gcc_4.8.5"
+  },
+  {
+    "option": "prefetch_loop_arrays",
+    "options_tested": 3,
+    "tests": 22,
+    "cost": 4.324999999999999,
+    "version": "gcc_4.8.5"
+  },
+  {
+    "option": "debug_g",
+    "options_tested": 4,
+    "tests": 28,
+    "cost": 5.574299999999999,
+    "version": "gcc_4.8.5"
+  },
+  {
+    "option": "sanitize_address",
+    "options_tested": 5,
+    "tests": 34,
+    "cost": 6.828799999999999,
+    "version": "gcc_4.8.5"
+  },
+  {
+    "option": "finline_functions",
+    "options_tested": 6,
+    "tests": 40,
+    "cost": 8.0618,
+    "version": "gcc_4.8.5"
+  },
+  {
+    "option": "arch_bits",
+    "options_tested": 7,
+    "tests": 52,
+    "cost": 10.6917,
+    "version": "gcc_4.8.5"
+  },
+  {
+    "option": "flto",
+    "options_tested": 8,
+    "tests": 58,
+    "cost": 12.043400000000002,
+    "version": "gcc_4.8.5"
+  },
+  {
+    "option": "fno_inline",
+    "options_tested": 9,
+    "tests": 64,
+    "cost": 13.212800000000001,
+    "version": "gcc_4.8.5"
+  },
+  {
+    "option": "fno_devirtualize",
+    "options_tested": 10,
+    "tests": 70,
+    "cost": 14.448800000000002,
+    "version": "gcc_4.8.5"
+  },
+  {
+    "option": "fbounds_check",
+    "options_tested": 11,
+    "tests": 76,
+    "cost": 15.671300000000002,
+    "version": "gcc_4.8.5"
+  },
+  {
+    "option": "wsequence_point",
+    "options_tested": 12,
+    "tests": 82,
+    "cost": 16.907000000000004,
+    "version": "gcc_4.8.5"
+  },
+  {
+    "option": "fomit_frame_pointer",
+    "options_tested": 13,
+    "tests": 88,
+    "cost": 18.081200000000003,
+    "version": "gcc_4.8.5"
+  },
+  {
+    "option": "ffunction_sections",
+    "options_tested": 14,
+    "tests": 94,
+    "cost": 19.2618,
+    "version": "gcc_4.8.5"
+  },
+  {
+    "option": "fno_common",
+    "options_tested": 15,
+    "tests": 100,
+    "cost": 20.6357,
+    "version": "gcc_4.8.5"
+  }
+]

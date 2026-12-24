@@ -1,0 +1,26 @@
+[
+  {
+    "bug_id": "CPB-Z-043",
+    "option": "dict",
+    "options_tested": 6,
+    "tests": 124,
+    "cost": 101.00730014499999,
+    "version": "xz_5.7.2"
+  },
+  {
+    "bug_id": "CPB-Z-045",
+    "option": "depth",
+    "options_tested": 8,
+    "tests": 143,
+    "cost": 217.03064490799997,
+    "version": "xz_5.8.0"
+  },
+  {
+    "bug_id": "CPB-Z-047",
+    "option": "dict",
+    "options_tested": 18,
+    "tests": 383,
+    "cost": 561.23887062,
+    "version": "xz_5.8.1"
+  }
+]

@@ -1,0 +1,7 @@
+[
+  "KeepAlive",
+  "KeepAliveTimeout",
+  "MaxKeepAliveRequests",
+  "SSLVerifyDepth",
+  "mod_proxy.KeepAlive"
+]

@@ -1,0 +1,22 @@
+{
+  "n": 560,
+  "by_type": {
+    "NONE": 100,
+    "Optimization": 79,
+    "Function": 114,
+    "Resource": 160,
+    "Tradeoff": 107
+  },
+  "by_source": {
+    "he500": 500,
+    "study60": 60
+  },
+  "label_map": {
+    "NONE": 0,
+    "Optimization": 1,
+    "Function": 2,
+    "Resource": 3,
+    "Tradeoff": 4
+  },
+  "note": "500 from ideas-labo/ndp rq1/data_pp (=CP-Detector DATA 500); +60 from the additional 60-option sample"
+}

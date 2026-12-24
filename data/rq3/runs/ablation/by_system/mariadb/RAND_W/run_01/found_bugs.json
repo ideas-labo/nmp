@@ -1,0 +1,12 @@
+[
+  "delay_key_write",
+  "index_merge",
+  "innodb_adaptive_hash_index",
+  "innodb_buffer_pool_size",
+  "innodb_flush_log_at_trx_commit",
+  "innodb_sort_buffer_size",
+  "join_cache_level",
+  "query_cache_size",
+  "query_cache_type",
+  "sort_buffer_size"
+]

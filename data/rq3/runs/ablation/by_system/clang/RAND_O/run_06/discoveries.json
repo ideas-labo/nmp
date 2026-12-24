@@ -1,0 +1,44 @@
+[
+  {
+    "bug_id": "anon_4_0",
+    "option": "arch_bits",
+    "options_tested": 4,
+    "tests": 4.0,
+    "cost": 0.0
+  },
+  {
+    "bug_id": "anon_6_0",
+    "option": "fno_inline",
+    "options_tested": 7,
+    "tests": 9.26666666666668,
+    "cost": 0.0
+  },
+  {
+    "bug_id": "anon_1_0",
+    "option": "opt_level",
+    "options_tested": 8,
+    "tests": 20.26666666666668,
+    "cost": 0.0
+  },
+  {
+    "bug_id": "anon_3_0",
+    "option": "sanitize_address",
+    "options_tested": 14,
+    "tests": 60.26666666666668,
+    "cost": 0.0
+  },
+  {
+    "bug_id": "anon_2_0",
+    "option": "debug_g",
+    "options_tested": 31,
+    "tests": 106.86666666666666,
+    "cost": 0.0
+  },
+  {
+    "bug_id": "anon_5_0",
+    "option": "flto",
+    "options_tested": 35,
+    "tests": 118.86666666666666,
+    "cost": 0.0
+  }
+]

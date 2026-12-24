@@ -1,0 +1,50 @@
+{
+  "mode": "rq2",
+  "options": [
+    "analyse",
+    "bframes",
+    "rc_lookahead",
+    "ref",
+    "subme",
+    "trellis",
+    "weightp",
+    "aq-mode",
+    "direct",
+    "fast_pskip",
+    "me_range",
+    "mixed_ref",
+    "scenecut"
+  ],
+  "ndp_order": [
+    "subme",
+    "aq-mode",
+    "analyse",
+    "fast_pskip",
+    "me_range",
+    "scenecut",
+    "bframes",
+    "weightp",
+    "rc_lookahead",
+    "direct",
+    "ref",
+    "mixed_ref",
+    "trellis"
+  ],
+  "nmp_order": [
+    "subme",
+    "aq-mode",
+    "analyse",
+    "fast_pskip",
+    "me_range",
+    "scenecut",
+    "bframes",
+    "weightp",
+    "rc_lookahead",
+    "direct",
+    "ref",
+    "mixed_ref",
+    "trellis"
+  ],
+  "cpd_us_option_order": "random_per_run",
+  "shared_numeric_order": false
+}

@@ -1,0 +1,8 @@
+[
+  "arch_bits",
+  "debug_g",
+  "flto",
+  "fno_inline",
+  "opt_level",
+  "sanitize_address"
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "bug_id": "CPB-Z-031",
+    "option": "format",
+    "options_tested": 1,
+    "tests": 6,
+    "cost": 3.2229780999999997,
+    "version": "lrzip_0.640"
+  },
+  {
+    "bug_id": "CPB-Z-032",
+    "option": "level",
+    "options_tested": 3,
+    "tests": 54,
+    "cost": 43.44393711999999,
+    "version": "lrzip_0.640"
+  },
+  {
+    "bug_id": "CPB-Z-033",
+    "option": "format",
+    "options_tested": 7,
+    "tests": 163,
+    "cost": 241.54624022,
+    "version": "lrzip_0.641"
+  },
+  {
+    "bug_id": "CPB-Z-034",
+    "option": "level",
+    "options_tested": 9,
+    "tests": 210,
+    "cost": 282.13893731999997,
+    "version": "lrzip_0.641"
+  },
+  {
+    "bug_id": "CPB-Z-036",
+    "option": "format",
+    "options_tested": 13,
+    "tests": 321,
+    "cost": 476.11517155999996,
+    "version": "lrzip_0.650"
+  },
+  {
+    "bug_id": "CPB-Z-035",
+    "option": "depth",
+    "options_tested": 14,
+    "tests": 348,
+    "cost": 498.63034975999994,
+    "version": "lrzip_0.650"
+  },
+  {
+    "bug_id": "CPB-Z-037",
+    "option": "level",
+    "options_tested": 15,
+    "tests": 351,
+    "cost": 499.06738676,
+    "version": "lrzip_0.650"
+  },
+  {
+    "bug_id": "CPB-Z-038",
+    "option": "memory",
+    "options_tested": 16,
+    "tests": 376,
+    "cost": 516.3678990599999,
+    "version": "lrzip_0.650"
+  },
+  {
+    "bug_id": "CPB-Z-039",
+    "option": "format",
+    "options_tested": 19,
+    "tests": 440,
+    "cost": 651.0754005599998,
+    "version": "lrzip_0.651"
+  },
+  {
+    "bug_id": "CPB-Z-040",
+    "option": "level",
+    "options_tested": 21,
+    "tests": 488,
+    "cost": 696.1112587599998,
+    "version": "lrzip_0.651"
+  },
+  {
+    "bug_id": "CPB-Z-041",
+    "option": "format",
+    "options_tested": 25,
+    "tests": 597,
+    "cost": 916.1035252599997,
+    "version": "lrzip_0.660"
+  },
+  {
+    "bug_id": "CPB-Z-042",
+    "option": "level",
+    "options_tested": 27,
+    "tests": 645,
+    "cost": 957.0402998599998,
+    "version": "lrzip_0.660"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  "arch_bits",
+  "debug_g",
+  "fbounds_check",
+  "ffunction_sections",
+  "finline_functions",
+  "flto",
+  "fno_common",
+  "fno_devirtualize",
+  "fno_inline",
+  "fno_tree_sra",
+  "fomit_frame_pointer",
+  "opt_level",
+  "prefetch_loop_arrays",
+  "sanitize_address",
+  "wsequence_point"
+]

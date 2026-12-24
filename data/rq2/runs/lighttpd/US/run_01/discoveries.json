@@ -1,0 +1,114 @@
+[
+  {
+    "bug_id": "CPB-H-016",
+    "option": "SERVER_MAX_KEEP_ALIVE_REQUESTS",
+    "options_tested": 8,
+    "tests": 879,
+    "cost": 959.801,
+    "version": "lighttpd_1.4.77"
+  },
+  {
+    "bug_id": "CPB-H-019",
+    "option": "SERVER_MAX_CONNECTIONS",
+    "options_tested": 13,
+    "tests": 1796,
+    "cost": 4045.5790000000006,
+    "version": "lighttpd_1.4.78"
+  },
+  {
+    "bug_id": "CPB-H-017",
+    "option": "KeepAliveTimeout",
+    "options_tested": 19,
+    "tests": 2578,
+    "cost": 5174.0,
+    "version": "lighttpd_1.4.78"
+  },
+  {
+    "bug_id": "CPB-H-018",
+    "option": "MaxKeepAliveRequests",
+    "options_tested": 20,
+    "tests": 2714,
+    "cost": 5358.286,
+    "version": "lighttpd_1.4.78"
+  },
+  {
+    "bug_id": "CPB-H-022",
+    "option": "SERVER_MAX_KEEP_ALIVE_REQUESTS",
+    "options_tested": 28,
+    "tests": 3610,
+    "cost": 8605.115,
+    "version": "lighttpd_1.4.79"
+  },
+  {
+    "bug_id": "CPB-H-020",
+    "option": "KeepAliveTimeout",
+    "options_tested": 29,
+    "tests": 3639,
+    "cost": 8608.631,
+    "version": "lighttpd_1.4.79"
+  },
+  {
+    "bug_id": "CPB-H-021",
+    "option": "MaxKeepAliveRequests",
+    "options_tested": 30,
+    "tests": 3752,
+    "cost": 8628.956,
+    "version": "lighttpd_1.4.79"
+  },
+  {
+    "bug_id": "CPB-H-024",
+    "option": "SERVER_MAX_CONNECTIONS",
+    "options_tested": 33,
+    "tests": 4093,
+    "cost": 10226.116999999997,
+    "version": "lighttpd_1.4.80"
+  },
+  {
+    "bug_id": "CPB-H-025",
+    "option": "SERVER_MAX_KEEP_ALIVE_REQUESTS",
+    "options_tested": 38,
+    "tests": 4500,
+    "cost": 10671.694999999998,
+    "version": "lighttpd_1.4.80"
+  },
+  {
+    "bug_id": "CPB-H-023",
+    "option": "MaxKeepAliveRequests",
+    "options_tested": 40,
+    "tests": 5009,
+    "cost": 11728.491999999998,
+    "version": "lighttpd_1.4.80"
+  },
+  {
+    "bug_id": "CPB-H-028",
+    "option": "SERVER_MAX_CONNECTIONS",
+    "options_tested": 43,
+    "tests": 5388,
+    "cost": 13773.840999999993,
+    "version": "lighttpd_1.4.81"
+  },
+  {
+    "bug_id": "CPB-H-026",
+    "option": "KeepAliveTimeout",
+    "options_tested": 49,
+    "tests": 6174,
+    "cost": 14622.261999999993,
+    "version": "lighttpd_1.4.81"
+  },
+  {
+    "bug_id": "CPB-H-027",
+    "option": "MaxKeepAliveRequests",
+    "options_tested": 50,
+    "tests": 6311,
+    "cost": 14752.908999999994,
+    "version": "lighttpd_1.4.81"
+  },
+  {
+    "bug_id": "CPB-H-029",
+    "option": "MaxKeepAliveRequests",
+    "options_tested": 54,
+    "tests": 7118,
+    "cost": 16718.745999999992,
+    "version": "lighttpd_1.4.82"
+  }
+]

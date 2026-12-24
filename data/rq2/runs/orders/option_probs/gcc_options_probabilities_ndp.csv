@@ -1,0 +1,17 @@
+option_name,option_probability
+fno_tree_sra,0.925517380238
+opt_level,0.108136154711
+prefetch_loop_arrays,0.0221104212105
+debug_g,0.0203717071563
+sanitize_address,0.00896721892059
+finline_functions,0.00305624329485
+arch_bits,0.0022841563914
+flto,0.001844608807
+fno_inline,0.000642209895886
+fno_devirtualize,0.000430019339547
+fbounds_check,0.000389351334888
+wsequence_point,0.000271311844699
+fomit_frame_pointer,0.000200891023269
+ffunction_sections,1e-12
+fno_common,1e-12
+fno_strict_aliasing,1e-12

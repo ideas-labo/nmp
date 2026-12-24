@@ -1,0 +1,341 @@
+{
+  "description": "Paper RQ4 transfer directions. Scores are in data/rq4/results/reports/<report>/transfer_report.csv.",
+  "directions": [
+    {
+      "category": "HTTP Server",
+      "report": "http",
+      "source_label": "Apache httpd 2.2.16",
+      "target_label": "lighttpd 1.4.79",
+      "source_key": "httpd_2.2.16_time",
+      "target_key": "lighttpd_1.4.79_time"
+    },
+    {
+      "category": "HTTP Server",
+      "report": "http",
+      "source_label": "lighttpd 1.4.79",
+      "target_label": "Apache httpd 2.2.16",
+      "source_key": "lighttpd_1.4.79_time",
+      "target_key": "httpd_2.2.16_time"
+    },
+    {
+      "category": "HTTP Server",
+      "report": "http",
+      "source_label": "Apache httpd 2.2.4",
+      "target_label": "lighttpd 1.4.78",
+      "source_key": "httpd_2.2.4_time",
+      "target_key": "lighttpd_1.4.78_time"
+    },
+    {
+      "category": "HTTP Server",
+      "report": "http",
+      "source_label": "lighttpd 1.4.78",
+      "target_label": "Apache httpd 2.2.4",
+      "source_key": "lighttpd_1.4.78_time",
+      "target_key": "httpd_2.2.4_time"
+    },
+    {
+      "category": "HTTP Server",
+      "report": "http",
+      "source_label": "Apache httpd 2.2.6",
+      "target_label": "lighttpd 1.4.80",
+      "source_key": "httpd_2.2.6_time",
+      "target_key": "lighttpd_1.4.80_time"
+    },
+    {
+      "category": "HTTP Server",
+      "report": "http",
+      "source_label": "lighttpd 1.4.80",
+      "target_label": "Apache httpd 2.2.6",
+      "source_key": "lighttpd_1.4.80_time",
+      "target_key": "httpd_2.2.6_time"
+    },
+    {
+      "category": "HTTP Server",
+      "report": "http",
+      "source_label": "Apache httpd 2.2.9",
+      "target_label": "lighttpd 1.4.81",
+      "source_key": "httpd_2.2.9_time",
+      "target_key": "lighttpd_1.4.81_time"
+    },
+    {
+      "category": "HTTP Server",
+      "report": "http",
+      "source_label": "lighttpd 1.4.81",
+      "target_label": "Apache httpd 2.2.9",
+      "source_key": "lighttpd_1.4.81_time",
+      "target_key": "httpd_2.2.9_time"
+    },
+    {
+      "category": "HTTP Server",
+      "report": "http",
+      "source_label": "Apache httpd 2.4.1",
+      "target_label": "lighttpd 1.4.77",
+      "source_key": "httpd_2.4.1_time",
+      "target_key": "lighttpd_1.4.77_time"
+    },
+    {
+      "category": "HTTP Server",
+      "report": "http",
+      "source_label": "lighttpd 1.4.77",
+      "target_label": "Apache httpd 2.4.1",
+      "source_key": "lighttpd_1.4.77_time",
+      "target_key": "httpd_2.4.1_time"
+    },
+    {
+      "category": "HTTP Server",
+      "report": "http",
+      "source_label": "Apache httpd 2.4.4",
+      "target_label": "lighttpd 1.4.82",
+      "source_key": "httpd_2.4.4_time",
+      "target_key": "lighttpd_1.4.82_time"
+    },
+    {
+      "category": "HTTP Server",
+      "report": "http",
+      "source_label": "lighttpd 1.4.82",
+      "target_label": "Apache httpd 2.4.4",
+      "source_key": "lighttpd_1.4.82_time",
+      "target_key": "httpd_2.4.4_time"
+    },
+    {
+      "category": "Relational Database",
+      "report": "db",
+      "source_label": "MySQL 5.5",
+      "target_label": "MariaDB 10.1",
+      "source_key": "mysql_5.5_cost",
+      "target_key": "mariadb_10.1_cost"
+    },
+    {
+      "category": "Relational Database",
+      "report": "db",
+      "source_label": "MariaDB 10.1",
+      "target_label": "MySQL 5.5",
+      "source_key": "mariadb_10.1_cost",
+      "target_key": "mysql_5.5_cost"
+    },
+    {
+      "category": "Relational Database",
+      "report": "db",
+      "source_label": "MySQL 5.6",
+      "target_label": "MariaDB 10.11",
+      "source_key": "mysql_5.6_cost",
+      "target_key": "mariadb_10.11_cost"
+    },
+    {
+      "category": "Relational Database",
+      "report": "db",
+      "source_label": "MariaDB 10.11",
+      "target_label": "MySQL 5.6",
+      "source_key": "mariadb_10.11_cost",
+      "target_key": "mysql_5.6_cost"
+    },
+    {
+      "category": "Relational Database",
+      "report": "db",
+      "source_label": "MySQL 5.7",
+      "target_label": "MariaDB 10.3",
+      "source_key": "mysql_5.7_cost",
+      "target_key": "mariadb_10.3_cost"
+    },
+    {
+      "category": "Relational Database",
+      "report": "db",
+      "source_label": "MariaDB 10.3",
+      "target_label": "MySQL 5.7",
+      "source_key": "mariadb_10.3_cost",
+      "target_key": "mysql_5.7_cost"
+    },
+    {
+      "category": "Relational Database",
+      "report": "db",
+      "source_label": "MySQL 8.0",
+      "target_label": "MariaDB 10.6",
+      "source_key": "mysql_8.0_cost",
+      "target_key": "mariadb_10.6_cost"
+    },
+    {
+      "category": "Relational Database",
+      "report": "db",
+      "source_label": "MariaDB 10.6",
+      "target_label": "MySQL 8.0",
+      "source_key": "mariadb_10.6_cost",
+      "target_key": "mysql_8.0_cost"
+    },
+    {
+      "category": "Video Encoder",
+      "report": "video",
+      "source_label": "x265 3.3",
+      "target_label": "x264 0.165",
+      "source_key": "x265_3.3_cost",
+      "target_key": "x264_0.165_cost"
+    },
+    {
+      "category": "Video Encoder",
+      "report": "video",
+      "source_label": "x264 0.165",
+      "target_label": "x265 3.3",
+      "source_key": "x264_0.165_cost",
+      "target_key": "x265_3.3_cost"
+    },
+    {
+      "category": "Video Encoder",
+      "report": "video",
+      "source_label": "x265 3.4",
+      "target_label": "x264 0.152",
+      "source_key": "x265_3.4_cost",
+      "target_key": "x264_0.152_cost"
+    },
+    {
+      "category": "Video Encoder",
+      "report": "video",
+      "source_label": "x264 0.152",
+      "target_label": "x265 3.4",
+      "source_key": "x264_0.152_cost",
+      "target_key": "x265_3.4_cost"
+    },
+    {
+      "category": "Video Encoder",
+      "report": "video",
+      "source_label": "x265 3.5",
+      "target_label": "x264 0.164",
+      "source_key": "x265_3.5_cost",
+      "target_key": "x264_0.164_cost"
+    },
+    {
+      "category": "Video Encoder",
+      "report": "video",
+      "source_label": "x264 0.164",
+      "target_label": "x265 3.5",
+      "source_key": "x264_0.164_cost",
+      "target_key": "x265_3.5_cost"
+    },
+    {
+      "category": "File Compression",
+      "report": "compress",
+      "source_label": "XZ Utils 5.7.2",
+      "target_label": "lrzip 0.640",
+      "source_key": "xz_5.7.2_time",
+      "target_key": "lrzip_0.640_time"
+    },
+    {
+      "category": "File Compression",
+      "report": "compress",
+      "source_label": "lrzip 0.640",
+      "target_label": "XZ Utils 5.7.2",
+      "source_key": "lrzip_0.640_time",
+      "target_key": "xz_5.7.2_time"
+    },
+    {
+      "category": "File Compression",
+      "report": "compress",
+      "source_label": "XZ Utils 5.8.0",
+      "target_label": "lrzip 0.641",
+      "source_key": "xz_5.8.0_time",
+      "target_key": "lrzip_0.641_time"
+    },
+    {
+      "category": "File Compression",
+      "report": "compress",
+      "source_label": "lrzip 0.641",
+      "target_label": "XZ Utils 5.8.0",
+      "source_key": "lrzip_0.641_time",
+      "target_key": "xz_5.8.0_time"
+    },
+    {
+      "category": "File Compression",
+      "report": "compress",
+      "source_label": "XZ Utils 5.8.1",
+      "target_label": "lrzip 0.651",
+      "source_key": "xz_5.8.1_time",
+      "target_key": "lrzip_0.651_time"
+    },
+    {
+      "category": "File Compression",
+      "report": "compress",
+      "source_label": "lrzip 0.651",
+      "target_label": "XZ Utils 5.8.1",
+      "source_key": "lrzip_0.651_time",
+      "target_key": "xz_5.8.1_time"
+    },
+    {
+      "category": "File Compression",
+      "report": "compress",
+      "source_label": "XZ Utils 5.8.2",
+      "target_label": "lrzip 0.650",
+      "source_key": "xz_5.8.2_time",
+      "target_key": "lrzip_0.650_time"
+    },
+    {
+      "category": "File Compression",
+      "report": "compress",
+      "source_label": "lrzip 0.650",
+      "target_label": "XZ Utils 5.8.2",
+      "source_key": "lrzip_0.650_time",
+      "target_key": "xz_5.8.2_time"
+    },
+    {
+      "category": "File Compression",
+      "report": "compress",
+      "source_label": "XZ Utils 5.8.3",
+      "target_label": "lrzip 0.660",
+      "source_key": "xz_5.8.3_time",
+      "target_key": "lrzip_0.660_time"
+    },
+    {
+      "category": "File Compression",
+      "report": "compress",
+      "source_label": "lrzip 0.660",
+      "target_label": "XZ Utils 5.8.3",
+      "source_key": "lrzip_0.660_time",
+      "target_key": "xz_5.8.3_time"
+    },
+    {
+      "category": "Compiler Toolchain",
+      "report": "compile",
+      "source_label": "Clang 3.2",
+      "target_label": "GCC 7.3",
+      "source_key": "clang_3.2_cost",
+      "target_key": "gcc_7.3_cost"
+    },
+    {
+      "category": "Compiler Toolchain",
+      "report": "compile",
+      "source_label": "GCC 7.3",
+      "target_label": "Clang 3.2",
+      "source_key": "gcc_7.3_cost",
+      "target_key": "clang_3.2_cost"
+    },
+    {
+      "category": "Compiler Toolchain",
+      "report": "compile",
+      "source_label": "Clang 3.6",
+      "target_label": "GCC 5.4",
+      "source_key": "clang_3.6_cost",
+      "target_key": "gcc_5.4_cost"
+    },
+    {
+      "category": "Compiler Toolchain",
+      "report": "compile",
+      "source_label": "GCC 5.4",
+      "target_label": "Clang 3.6",
+      "source_key": "gcc_5.4_cost",
+      "target_key": "clang_3.6_cost"
+    },
+    {
+      "category": "Compiler Toolchain",
+      "report": "compile",
+      "source_label": "Clang 5.0.0",
+      "target_label": "GCC 4.8.5",
+      "source_key": "clang_5.0.0_cost",
+      "target_key": "gcc_4.8.5_cost"
+    },
+    {
+      "category": "Compiler Toolchain",
+      "report": "compile",
+      "source_label": "GCC 4.8.5",
+      "target_label": "Clang 5.0.0",
+      "source_key": "gcc_4.8.5_cost",
+      "target_key": "clang_5.0.0_cost"
+    }
+  ]
+}

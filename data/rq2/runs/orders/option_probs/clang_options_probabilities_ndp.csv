@@ -1,0 +1,11 @@
+option_name,option_probability
+opt_level,0.108136154711
+debug_g,0.0203717071563
+sanitize_address,0.00896721892059
+arch_bits,0.0022841563914
+flto,0.001844608807
+fno_inline,0.000642209895886
+fomit_frame_pointer,0.000200891023269
+ffunction_sections,1e-12
+fno_strict_aliasing,1e-12
+fno_common,1e-12

@@ -1,0 +1,10 @@
+{
+  "minutes_per_test": {
+    "mysql": 4.4,
+    "mariadb": 1.1,
+    "apache": 4.2,
+    "gcc": 1.2523809523809524,
+    "clang": 1.1634349030470914
+  },
+  "note": "Multiply test counts by these rates where applicable. Otherwise convert recorded seconds to minutes."
+}

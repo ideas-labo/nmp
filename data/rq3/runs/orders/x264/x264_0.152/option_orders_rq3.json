@@ -1,0 +1,32 @@
+{
+  "mode": "rq3",
+  "options": [
+    "analyse",
+    "bframes",
+    "rc_lookahead",
+    "ref",
+    "subme",
+    "trellis",
+    "weightp"
+  ],
+  "ndp_order": [
+    "subme",
+    "analyse",
+    "bframes",
+    "weightp",
+    "rc_lookahead",
+    "ref",
+    "trellis"
+  ],
+  "nmp_order": [
+    "subme",
+    "analyse",
+    "bframes",
+    "weightp",
+    "rc_lookahead",
+    "ref",
+    "trellis"
+  ],
+  "cpd_us_option_order": "shared_ndp_numeric_order",
+  "shared_numeric_order": true
+}
