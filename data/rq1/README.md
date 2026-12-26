@@ -1,7 +1,7 @@
-# RQ1 - CPBug type estimation
+# RQ1 - CPBug Type Estimation
 
-Table VII compares NMP, CP-Detector (CPD) and Keyword Searching (KS) on five CPBug types.
+We compare NMP, CP-Detector (CPD) and Keyword Searching (KS) across five CPBug types. The [560 labeled options](runs/data_pp/all_560.csv) include 500 from [NDP](https://github.com/ideas-labo/ndp/tree/a3b50048eeef190d393e19ec0fc0e92d5c95b583/rq1) and 60 from five additional systems. NMP uses ten-fold cross-validation.
 
-[Scores by type](results/summary.csv) report precision and recall in percent and F1 on a 0-1 scale. The [560 options](runs/data_pp/all_560.csv) combine 500 options from the [NDP dataset](https://github.com/ideas-labo/ndp/tree/a3b50048eeef190d393e19ec0fc0e92d5c95b583/rq1) with 60 additional options.
-
-[NMP predictions](runs/nmp_predictions.csv) and [CPD predictions](runs/cpd_predictions.csv) follow dataset order. NMP uses ten-fold evaluation on the [lowercase model inputs](runs/data_pp/all_560.jsonl). CPD uses the published CARs-100 rules with spaCy. KS combines the NDP results for 500 options with [60 predictions](runs/ks_predictions.csv).
+| Paper | Methods | Measures |
+|---|---|---|
+| [Table VII](results/summary.csv) | NMP, CPD, KS | Precision, recall and F1 score by CPBug type |

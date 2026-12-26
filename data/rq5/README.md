@@ -1,5 +1,7 @@
 # RQ5 - Detecting New CPBugs
 
-[CPBug records](results/cpbugs.json) give the system, version, option, type, workload, value transition and performance metric for the 53 CPBugs across ten systems in Table XII. Each record selects the workload and transition with the largest mean slowdown for the instance.
+We compare performance before and after an option value change under the same workload. For each CPBug, we report the workload and value transition with the largest mean slowdown across five paired measurements.
 
-The comparison field specifies the numerator and denominator of the paired cost ratio. Slowdown is the mean of five ratios. For example, 1.25 represents a 25% degradation.
+| Paper | Systems | CPBugs | Performance degradation |
+|---|---:|---:|---:|
+| [Table XII](results/cpbugs.json) | 10 | 53 | 1.06×–3.90× |
