@@ -1,98 +1,74 @@
 [
   {
-    "bug_id": "CPB-Z-031",
     "option": "format",
     "options_tested": 1,
     "tests": 3,
-    "cost": 4.828297,
-    "version": "lrzip_0.640"
+    "cost": 4.828297
   },
   {
-    "bug_id": "CPB-Z-032",
     "option": "level",
     "options_tested": 3,
     "tests": 51,
-    "cost": 54.76761702,
-    "version": "lrzip_0.640"
+    "cost": 54.76761702
   },
   {
-    "bug_id": "CPB-Z-033",
     "option": "format",
     "options_tested": 7,
     "tests": 157,
-    "cost": 265.04741812,
-    "version": "lrzip_0.641"
+    "cost": 265.04741812
   },
   {
-    "bug_id": "CPB-Z-034",
     "option": "level",
     "options_tested": 9,
     "tests": 205,
-    "cost": 315.63621292,
-    "version": "lrzip_0.641"
+    "cost": 315.63621292
   },
   {
-    "bug_id": "CPB-Z-036",
     "option": "format",
     "options_tested": 13,
     "tests": 311,
-    "cost": 518.46820656,
-    "version": "lrzip_0.650"
+    "cost": 518.46820656
   },
   {
-    "bug_id": "CPB-Z-035",
     "option": "depth",
     "options_tested": 14,
     "tests": 319,
-    "cost": 519.0545102599999,
-    "version": "lrzip_0.650"
+    "cost": 519.0545102599999
   },
   {
-    "bug_id": "CPB-Z-037",
     "option": "level",
     "options_tested": 15,
     "tests": 322,
-    "cost": 529.02562226,
-    "version": "lrzip_0.650"
+    "cost": 529.02562226
   },
   {
-    "bug_id": "CPB-Z-038",
     "option": "memory",
     "options_tested": 16,
     "tests": 328,
-    "cost": 529.4854124599999,
-    "version": "lrzip_0.650"
+    "cost": 529.4854124599999
   },
   {
-    "bug_id": "CPB-Z-039",
     "option": "format",
     "options_tested": 19,
     "tests": 389,
-    "cost": 633.85211586,
-    "version": "lrzip_0.651"
+    "cost": 633.85211586
   },
   {
-    "bug_id": "CPB-Z-040",
     "option": "level",
     "options_tested": 21,
     "tests": 435,
-    "cost": 678.71065866,
-    "version": "lrzip_0.651"
+    "cost": 678.71065866
   },
   {
-    "bug_id": "CPB-Z-041",
     "option": "format",
     "options_tested": 25,
     "tests": 541,
-    "cost": 900.23909886,
-    "version": "lrzip_0.660"
+    "cost": 900.23909886
   },
   {
-    "bug_id": "CPB-Z-042",
     "option": "level",
     "options_tested": 27,
     "tests": 589,
-    "cost": 965.58252706,
-    "version": "lrzip_0.660"
+    "cost": 965.58252706
   }
 ]

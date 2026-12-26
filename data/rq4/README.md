@@ -1,6 +1,6 @@
 # RQ4 - Workload transfer
 
-[Table S2](results/summary.csv) contains 168 costs across [42 version pairs](runs/pairings.json). Cost includes the first workload that reveals a CPBug. Lower is better.
+[Table S1](results/summary.csv) contains 168 costs across [42 version pairs](runs/pairings.json). Cost includes the first workload that reveals a CPBug. Lower is better.
 
 | Model | Directions with lower cost than random ranking |
 |---|---|

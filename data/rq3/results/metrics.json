@@ -297,5 +297,28 @@
       "min_per_bug": 20.03111726685134,
       "n_runs": 10
     }
+  },
+  "x265": {
+    "FULL": {
+      "bugs_mean": 2.0,
+      "opts_per_bug": 1.5,
+      "tests_per_bug": 32.9,
+      "min_per_bug": 132.99785775,
+      "n_runs": 10
+    },
+    "RAND_O": {
+      "bugs_mean": 2.0,
+      "opts_per_bug": 4.1,
+      "tests_per_bug": 77.9,
+      "min_per_bug": 247.35836800000007,
+      "n_runs": 10
+    },
+    "RAND_W": {
+      "bugs_mean": 2.0,
+      "opts_per_bug": 1.5,
+      "tests_per_bug": 34.5,
+      "min_per_bug": 157.65483125,
+      "n_runs": 10
+    }
   }
 }

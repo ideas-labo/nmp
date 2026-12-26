@@ -1,62 +1,53 @@
 [
   {
-    "bug_id": "CPB-Z-045",
     "option": "depth",
     "options_tested": 2,
     "tests": 50.0,
     "cost": 11.900300264000009
   },
   {
-    "bug_id": "CPB-Z-051",
     "option": "level",
     "options_tested": 8,
     "tests": 249.0,
     "cost": 263.13934350799985
   },
   {
-    "bug_id": "CPB-Z-048",
     "option": "format",
     "options_tested": 16,
     "tests": 538.0,
     "cost": 657.3791093789999
   },
   {
-    "bug_id": "CPB-Z-043",
     "option": "dict",
     "options_tested": 22,
     "tests": 691.0,
     "cost": 992.744372829
   },
   {
-    "bug_id": "CPB-Z-046",
     "option": "format",
     "options_tested": 24,
     "tests": 707.0,
     "cost": 1132.9920408579999
   },
   {
-    "bug_id": "CPB-Z-044",
     "option": "format",
     "options_tested": 25,
     "tests": 709.0,
     "cost": 1133.0321686129998
   },
   {
-    "bug_id": "CPB-Z-047",
     "option": "dict",
     "options_tested": 27,
     "tests": 760.0,
     "cost": 1164.1873576489998
   },
   {
-    "bug_id": "CPB-Z-050",
     "option": "level",
     "options_tested": 28,
     "tests": 772.0,
     "cost": 1252.9294802969998
   },
   {
-    "bug_id": "CPB-Z-049",
     "option": "format",
     "options_tested": 30,
     "tests": 818.0,

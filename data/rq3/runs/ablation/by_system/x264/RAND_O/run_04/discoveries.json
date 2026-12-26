@@ -1,20 +1,17 @@
 [
   {
-    "bug_id": "CPB-V-009",
     "option": "subme",
     "options_tested": 3,
     "tests": 117.0,
     "cost": 33392.0234
   },
   {
-    "bug_id": "CPB-V-010",
     "option": "subme",
     "options_tested": 18,
     "tests": 975.0,
     "cost": 73337.9637
   },
   {
-    "bug_id": "CPB-V-008",
     "option": "aq-mode",
     "options_tested": 20,
     "tests": 997.0,

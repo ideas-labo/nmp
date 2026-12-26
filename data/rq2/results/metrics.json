@@ -195,5 +195,28 @@
       "min_per_bug": 5.09094489502,
       "n_runs": 10
     }
+  },
+  "x265": {
+    "CPD": {
+      "bugs_mean": 2.0,
+      "opts_per_bug": 4.05,
+      "tests_per_bug": 69.2,
+      "min_per_bug": 217.3164654166667,
+      "n_runs": 10
+    },
+    "NMP": {
+      "bugs_mean": 2.0,
+      "opts_per_bug": 1.5,
+      "tests_per_bug": 32.9,
+      "min_per_bug": 132.99785775,
+      "n_runs": 10
+    },
+    "US": {
+      "bugs_mean": 2.0,
+      "opts_per_bug": 3.4,
+      "tests_per_bug": 70.5,
+      "min_per_bug": 245.41707625,
+      "n_runs": 10
+    }
   }
 }

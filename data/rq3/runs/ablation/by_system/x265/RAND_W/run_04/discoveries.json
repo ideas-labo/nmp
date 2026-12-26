@@ -1,0 +1,14 @@
+[
+  {
+    "option": "rdoq-level",
+    "options_tested": 2,
+    "tests": 46,
+    "cost": 13190.860900000001
+  },
+  {
+    "option": "aq-mode",
+    "options_tested": 3,
+    "tests": 52,
+    "cost": 13467.658800000003
+  }
+]

@@ -3,35 +3,30 @@
     "option": "KeepAlive",
     "options_tested": 1,
     "tests": 1,
-    "cost": 0.30000000000000004,
-    "version": "httpd_2.2.4"
+    "cost": 0.30000000000000004
   },
   {
     "option": "mod_proxy.KeepAlive",
     "options_tested": 2,
     "tests": 2,
-    "cost": 0.7370000000000001,
-    "version": "httpd_2.2.4"
+    "cost": 0.7370000000000001
   },
   {
     "option": "KeepAliveTimeout",
     "options_tested": 3,
     "tests": 5,
-    "cost": 0.921,
-    "version": "httpd_2.2.4"
+    "cost": 0.921
   },
   {
     "option": "MaxKeepAliveRequests",
     "options_tested": 4,
     "tests": 6,
-    "cost": 0.9750000000000001,
-    "version": "httpd_2.2.4"
+    "cost": 0.9750000000000001
   },
   {
     "option": "SSLVerifyDepth",
     "options_tested": 5,
     "tests": 8,
-    "cost": 12.418999999999999,
-    "version": "httpd_2.2.4"
+    "cost": 12.418999999999999
   }
 ]

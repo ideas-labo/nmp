@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 4: Tested options | MySQL, MariaDB, Apache, GCC, Clang | FULL runs | NDP option curves |
 | 5: Configuration-pair tests | MySQL, MariaDB, Apache, GCC, Clang | FULL runs | Proportional estimates |
-| 4 and 5 | X264, Lighttpd, XZ, Lrzip | Method runs | Method runs |
+| 4 and 5 | X264, X265, Lighttpd, XZ, Lrzip | Method runs | Method runs |
 
 The [FULL runs](../rq3/runs/ablation/by_system/) also supply the NMP series in Figure 6. The other [method runs](runs/) are grouped by system.
 

@@ -1,74 +1,56 @@
 [
   {
-    "bug_id": "CPB-Z-044",
     "option": "format",
     "options_tested": 1,
     "tests": 1,
-    "cost": 0.029764891,
-    "version": "xz_5.7.2"
+    "cost": 0.029764891
   },
   {
-    "bug_id": "CPB-Z-043",
     "option": "dict",
     "options_tested": 2,
     "tests": 4,
-    "cost": 0.060909511,
-    "version": "xz_5.7.2"
+    "cost": 0.060909511
   },
   {
-    "bug_id": "CPB-Z-046",
     "option": "format",
     "options_tested": 7,
     "tests": 155,
-    "cost": 237.943814042,
-    "version": "xz_5.8.0"
+    "cost": 237.943814042
   },
   {
-    "bug_id": "CPB-Z-045",
     "option": "depth",
     "options_tested": 9,
     "tests": 203,
-    "cost": 302.352123504,
-    "version": "xz_5.8.0"
+    "cost": 302.352123504
   },
   {
-    "bug_id": "CPB-Z-048",
     "option": "format",
     "options_tested": 13,
     "tests": 309,
-    "cost": 569.69119262,
-    "version": "xz_5.8.1"
+    "cost": 569.69119262
   },
   {
-    "bug_id": "CPB-Z-047",
     "option": "dict",
     "options_tested": 14,
     "tests": 310,
-    "cost": 569.698952668,
-    "version": "xz_5.8.1"
+    "cost": 569.698952668
   },
   {
-    "bug_id": "CPB-Z-049",
     "option": "format",
     "options_tested": 19,
     "tests": 461,
-    "cost": 763.0365590980001,
-    "version": "xz_5.8.2"
+    "cost": 763.0365590980001
   },
   {
-    "bug_id": "CPB-Z-050",
     "option": "level",
     "options_tested": 22,
     "tests": 552,
-    "cost": 862.7729704300001,
-    "version": "xz_5.8.2"
+    "cost": 862.7729704300001
   },
   {
-    "bug_id": "CPB-Z-051",
     "option": "level",
     "options_tested": 28,
     "tests": 723,
-    "cost": 1191.2846467430002,
-    "version": "xz_5.8.3"
+    "cost": 1191.2846467430002
   }
 ]

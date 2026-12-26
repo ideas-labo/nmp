@@ -1,104 +1,89 @@
 [
   {
-    "bug_id": "CPB-H-023",
     "option": "MaxKeepAliveRequests",
     "options_tested": 10,
     "tests": 1535.0,
     "cost": 3478.535999999998
   },
   {
-    "bug_id": "CPB-H-029",
     "option": "MaxKeepAliveRequests",
     "options_tested": 13,
     "tests": 2144.0,
     "cost": 4876.592999999997
   },
   {
-    "bug_id": "CPB-H-016",
     "option": "SERVER_MAX_KEEP_ALIVE_REQUESTS",
     "options_tested": 20,
     "tests": 2877.0,
     "cost": 5766.415999999998
   },
   {
-    "bug_id": "CPB-H-030",
     "option": "SERVER_MAX_CONNECTIONS",
     "options_tested": 23,
     "tests": 2942.0,
     "cost": 5833.909999999998
   },
   {
-    "bug_id": "CPB-H-024",
     "option": "SERVER_MAX_CONNECTIONS",
     "options_tested": 24,
     "tests": 2952.0,
     "cost": 5834.685999999998
   },
   {
-    "bug_id": "CPB-H-017",
     "option": "KeepAliveTimeout",
     "options_tested": 34,
     "tests": 4098.0,
     "cost": 7034.671999999998
   },
   {
-    "bug_id": "CPB-H-025",
     "option": "SERVER_MAX_KEEP_ALIVE_REQUESTS",
     "options_tested": 35,
     "tests": 4153.0,
     "cost": 7079.127999999998
   },
   {
-    "bug_id": "CPB-H-018",
     "option": "MaxKeepAliveRequests",
     "options_tested": 36,
     "tests": 4163.0,
     "cost": 8782.090999999997
   },
   {
-    "bug_id": "CPB-H-020",
     "option": "KeepAliveTimeout",
     "options_tested": 37,
     "tests": 4165.0,
     "cost": 8782.223999999997
   },
   {
-    "bug_id": "CPB-H-019",
     "option": "SERVER_MAX_CONNECTIONS",
     "options_tested": 38,
     "tests": 4202.0,
     "cost": 8790.135999999997
   },
   {
-    "bug_id": "CPB-H-026",
     "option": "KeepAliveTimeout",
     "options_tested": 44,
     "tests": 4588.0,
     "cost": 9354.127999999993
   },
   {
-    "bug_id": "CPB-H-028",
     "option": "SERVER_MAX_CONNECTIONS",
     "options_tested": 49,
     "tests": 5436.0,
     "cost": 10214.819999999996
   },
   {
-    "bug_id": "CPB-H-027",
     "option": "MaxKeepAliveRequests",
     "options_tested": 51,
     "tests": 5607.0,
     "cost": 11383.817999999996
   },
   {
-    "bug_id": "CPB-H-021",
     "option": "MaxKeepAliveRequests",
     "options_tested": 52,
     "tests": 5672.0,
     "cost": 12953.026999999995
   },
   {
-    "bug_id": "CPB-H-022",
     "option": "SERVER_MAX_KEEP_ALIVE_REQUESTS",
     "options_tested": 56,
     "tests": 6350.0,

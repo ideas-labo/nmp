@@ -1,0 +1,23 @@
+{
+  "mode": "rq3",
+  "options": [
+    "aq-mode",
+    "me_range",
+    "scenecut",
+    "weightp"
+  ],
+  "ndp_order": [
+    "aq-mode",
+    "weightp",
+    "scenecut",
+    "me_range"
+  ],
+  "nmp_order": [
+    "aq-mode",
+    "weightp",
+    "scenecut",
+    "me_range"
+  ],
+  "cpd_us_option_order": "not_applicable",
+  "shared_numeric_order": false
+}

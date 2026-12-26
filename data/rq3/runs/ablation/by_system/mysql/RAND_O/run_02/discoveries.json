@@ -1,209 +1,179 @@
 [
   {
-    "bug_id": "anon_42_0",
     "option": "innodb_change_buffer_max_size",
     "options_tested": 5,
     "tests": 7.0,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_4_0",
     "option": "foreign_key_checks",
     "options_tested": 10,
     "tests": 20.0,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_9_0",
     "option": "query_cache_size",
     "options_tested": 13,
     "tests": 47.133333333333326,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_25_0",
     "option": "relay_log_recovery",
     "options_tested": 14,
     "tests": 49.133333333333326,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_16_0",
     "option": "innodb_thread_concurrency",
     "options_tested": 20,
     "tests": 61.26666666666665,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_20_0",
     "option": "table_open_cache",
     "options_tested": 23,
     "tests": 88.26666666666665,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_15_0",
     "option": "innodb_read_ahead_threshold",
     "options_tested": 26,
     "tests": 241.26666666666665,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_6_0",
     "option": "innodb_flush_log_at_trx_commit",
     "options_tested": 38,
     "tests": 286.26666666666665,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_3_0",
     "option": "innodb_flush_method",
     "options_tested": 42,
     "tests": 295.26666666666665,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_5_0",
     "option": "innodb_log_file_size",
     "options_tested": 47,
     "tests": 305.26666666666665,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_23_0",
     "option": "old_alter_table",
     "options_tested": 54,
     "tests": 317.26666666666665,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_22_0",
     "option": "innodb_stats_persistent",
     "options_tested": 60,
     "tests": 329.26666666666665,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_14_0",
     "option": "innodb_max_dirty_pages_pct",
     "options_tested": 69,
     "tests": 513.2666666666667,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_19_0",
     "option": "sync_binlog",
     "options_tested": 74,
     "tests": 524.2666666666667,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_7_0",
     "option": "innodb_buffer_pool_size",
     "options_tested": 76,
     "tests": 528.2666666666667,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_28_0",
     "option": "query_cache_type",
     "options_tested": 81,
     "tests": 711.2666666666667,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_2_0",
     "option": "innodb_file_per_table",
     "options_tested": 87,
     "tests": 723.2666666666667,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_1_0",
     "option": "storage_engine",
     "options_tested": 88,
     "tests": 724.2666666666667,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_18_0",
     "option": "sort_buffer_size",
     "options_tested": 94,
     "tests": 749.2666666666667,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_47_0",
     "option": "innodb_lru_scan_depth",
     "options_tested": 95,
     "tests": 750.2666666666667,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_17_0",
     "option": "join_buffer_size",
     "options_tested": 96,
     "tests": 751.2666666666667,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_26_0",
     "option": "skip-thread-priority",
     "options_tested": 98,
     "tests": 753.2666666666667,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_21_0",
     "option": "innodb_adaptive_hash_index",
     "options_tested": 102,
     "tests": 764.4,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_13_0",
     "option": "innodb_io_capacity",
     "options_tested": 109,
     "tests": 924.4,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_10_0",
     "option": "binlog_format",
     "options_tested": 111,
     "tests": 932.4,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_46_0",
     "option": "innodb_io_capacity_max",
     "options_tested": 123,
     "tests": 954.5333333333333,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_27_0",
     "option": "index_merge",
     "options_tested": 128,
     "tests": 965.5333333333333,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_24_0",
     "option": "performance_schema",
     "options_tested": 130,
     "tests": 967.5333333333333,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_12_0",
     "option": "innodb_fill_factor",
     "options_tested": 134,
     "tests": 984.5333333333333,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_50_0",
     "option": "innodb_sort_buffer_size",
     "options_tested": 136,
     "tests": 988.5333333333333,

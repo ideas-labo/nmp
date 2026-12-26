@@ -1,34 +1,29 @@
 [
   {
-    "bug_id": "anon_4_0",
     "option": "MaxKeepAliveRequests",
     "options_tested": 14,
     "tests": 40.62962962962965,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_3_0",
     "option": "KeepAliveTimeout",
     "options_tested": 24,
     "tests": 84.05555555555557,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_5_0",
     "option": "SSLVerifyDepth",
     "options_tested": 34,
     "tests": 107.07407407407413,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_2_0",
     "option": "mod_proxy.KeepAlive",
     "options_tested": 72,
     "tests": 220.75925925925924,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_1_0",
     "option": "KeepAlive",
     "options_tested": 73,
     "tests": 221.75925925925924,

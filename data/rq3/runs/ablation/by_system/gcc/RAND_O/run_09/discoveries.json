@@ -1,104 +1,89 @@
 [
   {
-    "bug_id": "anon_13_0",
     "option": "fomit_frame_pointer",
     "options_tested": 4,
     "tests": 6.0,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_15_0",
     "option": "fno_common",
     "options_tested": 6,
     "tests": 10.0,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_9_0",
     "option": "fno_inline",
     "options_tested": 9,
     "tests": 13.0,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_7_0",
     "option": "arch_bits",
     "options_tested": 11,
     "tests": 24.0,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_12_0",
     "option": "wsequence_point",
     "options_tested": 19,
     "tests": 61.0,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_14_0",
     "option": "ffunction_sections",
     "options_tested": 21,
     "tests": 64.0,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_1_0",
     "option": "fno_tree_sra",
     "options_tested": 22,
     "tests": 65.0,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_8_0",
     "option": "flto",
     "options_tested": 23,
     "tests": 66.0,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_6_0",
     "option": "finline_functions",
     "options_tested": 25,
     "tests": 72.0,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_10_0",
     "option": "fno_devirtualize",
     "options_tested": 27,
     "tests": 74.0,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_2_0",
     "option": "opt_level",
     "options_tested": 28,
     "tests": 78.0,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_4_0",
     "option": "debug_g",
     "options_tested": 30,
     "tests": 80.0,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_11_0",
     "option": "fbounds_check",
     "options_tested": 32,
     "tests": 82.0,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_3_0",
     "option": "prefetch_loop_arrays",
     "options_tested": 34,
     "tests": 87.0,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_5_0",
     "option": "sanitize_address",
     "options_tested": 38,
     "tests": 91.0,

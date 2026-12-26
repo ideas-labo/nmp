@@ -1,69 +1,59 @@
 [
   {
-    "bug_id": "anon_6_0",
     "option": "innodb_adaptive_hash_index",
     "options_tested": 30,
     "tests": 155.46875,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_5_0",
     "option": "innodb_flush_log_at_trx_commit",
     "options_tested": 35,
     "tests": 163.85416666666669,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_8_0",
     "option": "query_cache_size",
     "options_tested": 56,
     "tests": 273.5520833333333,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_9_0",
     "option": "index_merge",
     "options_tested": 57,
     "tests": 274.5520833333333,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_4_0",
     "option": "innodb_buffer_pool_size",
     "options_tested": 72,
     "tests": 314.4791666666666,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_1_0",
     "option": "innodb_sort_buffer_size",
     "options_tested": 79,
     "tests": 328.86458333333326,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_10_0",
     "option": "join_cache_level",
     "options_tested": 86,
     "tests": 341.2499999999999,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_3_0",
     "option": "query_cache_type",
     "options_tested": 93,
     "tests": 360.02083333333326,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_7_0",
     "option": "delay_key_write",
     "options_tested": 106,
     "tests": 386.79166666666663,
     "cost": 0.0
   },
   {
-    "bug_id": "anon_2_0",
     "option": "sort_buffer_size",
     "options_tested": 111,
     "tests": 396.1770833333333,

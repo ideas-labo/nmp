@@ -75,7 +75,7 @@ def validate_paper_data(metrics, out):
     for rq in ("rq2", "rq3"):
         base = DATA / rq / "results"
         table = rows(base / "comparison.csv")
-        check(len(table) == (27 if rq == "rq2" else 50), rq)
+        check(len(table) == (30 if rq == "rq2" else 54), rq)
         for row in table:
             system = row["system"]
             m = metrics[rq.upper()]["httpd" if system == "apache" else system]
@@ -104,7 +104,7 @@ def validate_paper_data(metrics, out):
             if row["series"] == "mean":
                 groups[row["panel"], row["system"], row["method"]].append(
                     (float(row["x"]), float(row["cpbugs"])))
-        check(len(groups) == (54 if rq == "rq2" else 50), (rq, len(groups)))
+        check(len(groups) == (60 if rq == "rq2" else 54), (rq, len(groups)))
         for key, points in groups.items():
             panel, system, method = key
             check(all(x <= u and y <= v for (x, y), (u, v) in zip(points, points[1:])), key)
@@ -114,7 +114,7 @@ def validate_paper_data(metrics, out):
             out.mkdir(parents=True, exist_ok=True)
             for name in ("comparison", "curves"):
                 (out / f"{rq}_{name}.csv").write_bytes((base / f"{name}.csv").read_bytes())
-    print("RQ2 and RQ3: checked 77 table rows and 104 mean curves.")
+    print("RQ2 and RQ3: checked 84 table rows and 114 mean curves.")
 
 
 def main():
@@ -171,7 +171,7 @@ def main():
     print("RQ1: 560 inputs and NMP and CPD predictions checked.")
 
     metrics = {rq: load(DATA / rq.lower() / "results/metrics.json") for rq in ("RQ2", "RQ3")}
-    check(set(metrics["RQ2"]) == set(metrics["RQ3"]) and len(metrics["RQ2"]) == 9, "System count")
+    check(set(metrics["RQ2"]) == set(metrics["RQ3"]) and len(metrics["RQ2"]) == 10, "System count")
     check_value_replay(metrics["RQ3"])
     validate_paper_data(metrics, out)
     for key in metrics["RQ2"]:
@@ -186,7 +186,7 @@ def main():
         export(rq.lower(),["system","method"]+fields,
                ((("apache" if sys == "httpd" else sys),method,*[v.get(k) for k in fields]) for sys,methods in metrics[rq].items()
                 for method,v in methods.items() if v.get("n_runs",1)))
-    print("RQ2: checked summary values. RQ3: recomputed FULL and RAND_W costs for nine systems.")
+    print("RQ2: checked summary values. RQ3: recomputed FULL and RAND_W costs for ten systems.")
 
     base = DATA / "rq4"
     scores = {}
@@ -209,7 +209,7 @@ def main():
     print("RQ4: 168 scores,",len({r[:3] for r in selected if r[-1]}),"directions with rankings.")
 
     bugs = load(DATA / "rq5/results/cpbugs.json")
-    check(len(bugs)==len({b["bug_id"] for b in bugs})==51, "RQ5 IDs")
+    check(len(bugs)==len({b["bug_id"] for b in bugs})==53, "RQ5 IDs")
     groups = defaultdict(list)
     for b in bugs:
         v = b["slowdown"]
@@ -217,7 +217,7 @@ def main():
         groups[b["system"]].append(v)
     export("rq5",["system","count","min_slowdown","max_slowdown"],
            ((k,len(v),min(v),max(v)) for k,v in sorted(groups.items())))
-    print("RQ5: 51 selected means across",len(groups),"systems.")
+    print("RQ5: 53 selected means across",len(groups),"systems.")
 
 
 if __name__ == "__main__":

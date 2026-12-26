@@ -3,70 +3,60 @@
     "option": "innodb_sort_buffer_size",
     "options_tested": 1,
     "tests": 7,
-    "cost": 88.0907,
-    "version": "mariadb_10.1"
+    "cost": 88.0907
   },
   {
     "option": "sort_buffer_size",
     "options_tested": 2,
     "tests": 15,
-    "cost": 224.24710000000002,
-    "version": "mariadb_10.1"
+    "cost": 224.24710000000002
   },
   {
     "option": "query_cache_type",
     "options_tested": 3,
     "tests": 19,
-    "cost": 295.9951,
-    "version": "mariadb_10.1"
+    "cost": 295.9951
   },
   {
     "option": "innodb_buffer_pool_size",
     "options_tested": 4,
     "tests": 30,
-    "cost": 317.37649999999996,
-    "version": "mariadb_10.1"
+    "cost": 317.37649999999996
   },
   {
     "option": "innodb_flush_log_at_trx_commit",
     "options_tested": 5,
     "tests": 31,
-    "cost": 317.73499999999996,
-    "version": "mariadb_10.1"
+    "cost": 317.73499999999996
   },
   {
     "option": "innodb_adaptive_hash_index",
     "options_tested": 6,
     "tests": 42,
-    "cost": 347.24249999999995,
-    "version": "mariadb_10.1"
+    "cost": 347.24249999999995
   },
   {
     "option": "delay_key_write",
     "options_tested": 7,
     "tests": 48,
-    "cost": 376.29653999999994,
-    "version": "mariadb_10.1"
+    "cost": 376.29653999999994
   },
   {
     "option": "query_cache_size",
     "options_tested": 8,
     "tests": 55,
-    "cost": 386.4637399999999,
-    "version": "mariadb_10.1"
+    "cost": 386.4637399999999
   },
   {
     "option": "index_merge",
     "options_tested": 9,
     "tests": 57,
-    "cost": 388.12337999999994,
-    "version": "mariadb_10.1"
+    "cost": 388.12337999999994
   },
   {
     "option": "join_cache_level",
     "options_tested": 10,
     "tests": 64,
-    "cost": 421.05197999999996,
-    "version": "mariadb_10.1"
+    "cost": 421.05197999999996
   }
 ]

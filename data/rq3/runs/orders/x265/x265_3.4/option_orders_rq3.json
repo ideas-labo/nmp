@@ -1,0 +1,20 @@
+{
+  "mode": "rq3",
+  "options": [
+    "me_range",
+    "rdoq-level",
+    "scenecut"
+  ],
+  "ndp_order": [
+    "rdoq-level",
+    "scenecut",
+    "me_range"
+  ],
+  "nmp_order": [
+    "rdoq-level",
+    "scenecut",
+    "me_range"
+  ],
+  "cpd_us_option_order": "not_applicable",
+  "shared_numeric_order": false
+}

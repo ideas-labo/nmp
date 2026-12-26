@@ -101,7 +101,7 @@
     "option_to": "1",
     "comparison": "to_over_from",
     "slowdown": 1.1230560547377735,
-    "metric": "Wall-clock Time (--threads 1)"
+    "metric": "Encoding Time"
   },
   {
     "bug_id": "CPB-V-009",
@@ -114,7 +114,7 @@
     "option_to": "1",
     "comparison": "to_over_from",
     "slowdown": 1.1642728481965674,
-    "metric": "Wall-clock Time (--threads 1)"
+    "metric": "Encoding Time"
   },
   {
     "bug_id": "CPB-V-010",
@@ -127,7 +127,7 @@
     "option_to": "1",
     "comparison": "to_over_from",
     "slowdown": 1.1085299330766833,
-    "metric": "Wall-clock Time (--threads 1)"
+    "metric": "Encoding Time"
   },
   {
     "bug_id": "CPB-H-011",
@@ -661,5 +661,31 @@
     "comparison": "to_over_from",
     "slowdown": 3.0446993073214608,
     "metric": "Compression Time"
+  },
+  {
+    "bug_id": "CPB-V-052",
+    "type": "Type-2",
+    "system": "x265",
+    "version": "3.4",
+    "option": "rdoq-level",
+    "workload": "CoverSong_360P-0aa2",
+    "option_from": "0",
+    "option_to": "2",
+    "comparison": "to_over_from",
+    "slowdown": 1.269608433268826,
+    "metric": "Encoding Time"
+  },
+  {
+    "bug_id": "CPB-V-053",
+    "type": "Type-4",
+    "system": "x265",
+    "version": "3.5",
+    "option": "aq-mode",
+    "workload": "Vlog_480P-0ddc",
+    "option_from": "1",
+    "option_to": "0",
+    "comparison": "to_over_from",
+    "slowdown": 1.1782420079528684,
+    "metric": "Encoding Time"
   }
 ]

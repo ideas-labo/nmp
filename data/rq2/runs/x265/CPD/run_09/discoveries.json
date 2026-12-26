@@ -1,0 +1,18 @@
+[
+  {
+    "bug_id": "CPB-V-053",
+    "option": "aq-mode",
+    "options_tested": 2,
+    "tests": 35,
+    "cost": 3369.4291000000003,
+    "version": "x265_3.5"
+  },
+  {
+    "bug_id": "CPB-V-052",
+    "option": "rdoq-level",
+    "options_tested": 7,
+    "tests": 121,
+    "cost": 21799.7287,
+    "version": "x265_3.4"
+  }
+]
